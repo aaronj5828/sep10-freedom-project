@@ -1,48 +1,54 @@
-# Content
-Topic: Mental Health Apps
+# Content 
+# Topic: Mental Health Apps
 
-## Overview/Introduction/Context 
-* Mental health apps are apps that help people care for their minds.
-* They can help people relax and manage stress.
-* People can use them on phones, tablets, and computers.
-* Some apps have videos, games, music, and exercises.
-* They can help people learn healthy ways to manage emotions.
+- Mental health apps are programs that help people take care of their minds.
+- They can help people relax and manage everyday stress.
+- People can use them on phones tablets and computers.
+- Some apps include meditation music and breathing exercises.
+- These apps use technology to make relaxation activities easier to access.
 
-## Part A: existing technology
+## Part A: Existing Technology
 
-##### Software
-* Headspace
-  * It is an app for meditation and relaxation.
-  * It has guided meditation videos and audio.
-  * It teaches people how to relax.
-  * It has exercises for stress and sleep.
-  * People can choose short or long activities.
-  * It works on iPhones and Android phones.
-  * It can also be used on a computer.
-  * Some sessions can be downloaded to use offline.
-  * [Here are the website](https://www.headspace.com)
+### Software
 
-##### Hardware
-* Smartphone / Tablet
-  * Examples: iPhone, iPad, and Samsung.
-  * They allow people to download mental health apps.
-  * People can listen to relaxing music.
-  * They can watch videos and follow exercises.
-  * They have speakers for guided meditation.
-  * They use Wi-Fi or mobile data to connect to apps.
-  * They have touchscreens that make apps easy to use.
-    
+ **Headspace**
+  - Headspace is an app for meditation and relaxation.
+  - It offers guided meditation and sleep activities.
+  - Users can practice mindfulness and breathing exercises.
+  - The app works on iPhones and Android phones.
+ **Calm**
+  - Calm is an app for sleep and relaxation.
+  - It offers relaxing music and nature sounds.
+  - Users can listen to bedtime stories.
+  - The app also includes breathing exercises.
+  - It works on Apple and Android devices.
 
-## Part B: possible future technology
-* AI Mental Health Assistant
-  * An app that uses artificial intelligence.
-  * It could give people personalized relaxation activities.
-  * It could suggest exercises based on their feelings.
-  * It could help people track their moods.
-  * It could notice changes in sleep habits.
-  * It could give reminders to take breaks.
-  * It could help people find professional support.
-  * It could work with smartwatches.
-  * It could make mental health support easier to access.
-  * It would need strong privacy and safety rules.
-  * It would not replace doctors or therapists.
+### Hardware
+
+ **Smartphone or Tablet**
+  - Examples include iPhone iPad and Samsung devices.
+  - These devices allow people to download mental health apps.
+  - Users can listen to music and watch videos.
+  - Their touchscreens make the apps easy to use.
+  - Wi-Fi or mobile data connects them to the internet.
+
+ **Smartwatch**
+  - Examples include Apple Watch and Samsung Galaxy Watch.
+  - These watches can track sleep and heart rate.
+  - Notifications can remind users to take breaks.
+  - They connect to smartphones and some can use wellness apps.
+
+
+## Part B: Possible Future Technology
+
+ **Idea: MoodSpace Machine**
+  - Moodspace would be a new machine designed to help people relax.
+  - The device would look like a small futuristic box for a bedroom.
+  - A built in projector would show nature scenes on the walls.
+  - Soft lights would change depending on the activity.
+  - Speakers would play relaxing sounds like rain and ocean waves.
+  - Guided breathing exercises would use moving lights to help people follow the rhythm.
+  - On a small screen users could choose different activities.
+  - By combining lights sounds and images MoodSpace would create a relaxing environment.
+  - This invention could help people take breaks and manage everyday stress.
+
