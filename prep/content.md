@@ -6,6 +6,7 @@
 - People can use them on phones tablets and computers.
 - Some apps include meditation music and breathing exercises.
 - These apps use technology to make relaxation activities easier to access.
+![image alt](https://raw.githubusercontent.com/aaronj5828/sep10-freedom-project/refs/heads/main/photo-1758876201548-ade1eff8b169.avif)
 
 ## Part A: Existing Technology
 
@@ -37,7 +38,7 @@
   - These watches can track sleep and heart rate.
   - Notifications can remind users to take breaks.
   - They connect to smartphones and some can use wellness apps.
-
+![Smartphone](https://raw.githubusercontent.com/aaronj5828/sep10-freedom-project/refs/heads/main/photo-1519069060891-f8c50519bf39.avif)
 
 ## Part B: Possible Future Technology
 
