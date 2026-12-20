@@ -5,7 +5,7 @@
 
 ## Content
 
-My project is about Mental Health Apps. I researched Headspace and Calm. Both apps have tools that help people relax. I learned about phones and smartwatches too. My new invention is called the MoodSpace Machine. It would use lights sounds and nature pictures to create a relaxing space.
+My project is about Mental Health Apps i esearched Headspace and Calm. Both apps have tools that help people relax i als learned about phones and smartwatches too. My new invention is called the MoodSpace Machine. It would use lights sounds and nature pictures to create a relaxing space.
 
 ## Sources
 
